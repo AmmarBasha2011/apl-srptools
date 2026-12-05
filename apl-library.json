@@ -1,0 +1,20 @@
+{
+  "name": "srptools",
+  "package": "srptools",
+  "version": "1.0.0",
+  "title": "مكتبة srptools — مكتبة srptools للغة APL للغة APL",
+  "description": "مكتبة srptools للغة APL. كلمات عربية للغة APL تلف حزمة srptools.",
+  "entry": "srptools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "srptools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "srptools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-srptools"
+}
